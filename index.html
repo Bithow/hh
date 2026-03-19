@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Betterseed International School | Uganda · South Sudan Curriculum</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts - Modern Sans Serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- ===== STICKY NAVIGATION ===== -->
+    <nav id="navbar">
+        <div class="nav-container">
+          <div class="logo">
+    <img src="Betterseed main logo.jpg" alt="Betterseed International School" class="logo-img">
+</div>
+            
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#programs">Programs</a>
+                <a href="#admissions">Admissions</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+                <a href="#apply" class="btn btn-primary nav-apply">Apply Now</a>
+            </div>
+            
+            <button class="mobile-toggle" id="menuToggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home">Home</a>
+            <a href="#programs">Programs</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+            <a href="#apply" class="btn btn-primary mobile-apply">Apply Now</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ===== HERO SECTION with SLIDER ===== -->
+        <section id="home" class="hero">
+            <div class="hero-slider">
+                <!-- Slide 1 -->
+                <div class="slide active" style="background-image: url('Betterseed\ General.jpg');">
+                    <div class="hero-content">
+                        <span class="hero-badge">Welcome to Betterseed</span>
+                        <h1>Shape Your Child's <span class="highlight">Future</span> Today</h1>
+                        <p class="hero-description">South Sudan Curriculum · Uganda · Day & Boarding · Ages 11-19</p>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">6+</span>
+                                <span class="stat-label">Years Excellence</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-label">Pass Rate</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-label">Students</span>
+                            </div>
+                        </div>
+                        <div class="hero-btns">
+                            <a href="#admissions" class="btn btn-primary btn-large">
+                                Apply Now <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/256700123456" class="btn btn-whatsapp btn-large" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="slide" style="background-image: url('Student\ six.jpg');">
+                    <div class="hero-content">
+                        <span class="hero-badge">Holistic Education</span>
+                        <h1>Academic <span class="highlight">Excellence</span> & Character</h1>
+                        <p class="hero-description">Modern labs · Sports · Arts · Leadership programs</p>
+                        <div class="hero-features">
+                            <span><i class="fas fa-flask"></i> Science Lab</span>
+                            <span><i class="fas fa-laptop"></i> Computer Lab</span>
+                            <span><i class="fas fa-book"></i> Library</span>
+                            <span><i class="fas fa-futbol"></i> Sports</span>
+                        </div>
+                        <div class="hero-btns">
+                            <a href="#admissions" class="btn btn-primary btn-large">
+                                Enroll Today <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/256700123456" class="btn btn-whatsapp btn-large" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="slide" style="background-image: url('Students\ Four.jpg');">
+                    <div class="hero-content">
+                        <span class="hero-badge">Boarding Available</span>
+                        <h1>A <span class="highlight">Home</span> Away From Home</h1>
+                        <p class="hero-description">Safe · Nurturing · 24/7 Care · Nutritious Meals</p>
+                        <div class="hero-testimonial">
+                            <i class="fas fa-quote-left"></i>
+                            "My daughter has grown so confident here!"
+                            <span>- Mary A., Parent</span>
+                        </div>
+                        <div class="hero-btns">
+                            <a href="#admissions" class="btn btn-primary btn-large">
+                                Apply for Boarding <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://wa.me/256700123456" class="btn btn-whatsapp btn-large" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <button class="slider-arrow prev" aria-label="Previous slide">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-arrow next" aria-label="Next slide">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <div class="slider-dots"></div>
+            </div>
+        </section>
+
+        <!-- ===== PROGRAMS SECTION (EXTENDED) ===== -->
+        <section id="programs" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Programs</span>
+                    <h2>South Sudan Curriculum <span class="highlight">Pathways</span></h2>
+                    <p class="section-description">Comprehensive secondary education tailored for success in East Africa and beyond</p>
+                </div>
+                
+                <div class="programs-grid">
+                    <!-- Program Card 1 - Junior Secondary -->
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <h3>Junior Secondary (Form 1-2)</h3>
+                        <div class="program-meta">
+                            <span><i class="fas fa-user-graduate"></i> Ages 11-14</span>
+                            <span><i class="fas fa-clock"></i> 2 Years</span>
+                        </div>
+                        <p class="program-description">Foundation years building critical thinking, sciences, and character. Small class sizes (max 25 students) ensure individual attention.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check-circle"></i> Mathematics & Sciences</li>
+                            <li><i class="fas fa-check-circle"></i> English & Literature</li>
+                            <li><i class="fas fa-check-circle"></i> Social Studies</li>
+                            <li><i class="fas fa-check-circle"></i> Computer Literacy</li>
+                        </ul>
+                        <a href="#admissions" class="program-cta">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <!-- Program Card 2 - Senior Secondary -->
+                    <div class="program-card featured">
+                        <div class="program-badge">Most Popular</div>
+                        <div class="program-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>Senior Secondary (Form 3-4)</h3>
+                        <div class="program-meta">
+                            <span><i class="fas fa-user-graduate"></i> Ages 14-16</span>
+                            <span><i class="fas fa-clock"></i> 2 Years</span>
+                        </div>
+                        <p class="program-description">National syllabus with optional subjects. Preparation for South Sudan Certificate of Secondary Education (SSCSE).</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check-circle"></i> Sciences (Bio, Chem, Phy)</li>
+                            <li><i class="fas fa-check-circle"></i> Humanities (Hist, Geo, CRE)</li>
+                            <li><i class="fas fa-check-circle"></i> Commerce & Accounting</li>
+                            <li><i class="fas fa-check-circle"></i> Optional: French / Arabic</li>
+                        </ul>
+                        <a href="#admissions" class="program-cta">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <!-- Program Card 3 - Advanced Level -->
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>Advanced Level (Form 5-6)</h3>
+                        <div class="program-meta">
+                            <span><i class="fas fa-user-graduate"></i> Ages 16-19</span>
+                            <span><i class="fas fa-clock"></i> 2 Years</span>
+                        </div>
+                        <p class="program-description">Pre‑university specialization. Choose from Sciences, Arts, or Business combinations for university entrance.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check-circle"></i> Sciences: PCB, PCM, BCM</li>
+                            <li><i class="fas fa-check-circle"></i> Arts: HEG, HKL, HKD</li>
+                            <li><i class="fas fa-check-circle"></i> Business: BAM, BAF, BAG</li>
+                            <li><i class="fas fa-check-circle"></i> University counseling</li>
+                        </ul>
+                        <a href="#admissions" class="program-cta">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <!-- Program Card 4 - Boarding -->
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Full Boarding Program</h3>
+                        <div class="program-meta">
+                            <span><i class="fas fa-clock"></i> Weekly / Term</span>
+                            <span><i class="fas fa-users"></i> Boys & Girls</span>
+                        </div>
+                        <p class="program-description">Modern dormitories, nutritious meals, supervised study, and weekend activities in a safe, nurturing environment.</p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check-circle"></i> Separate boys/girls hostels</li>
+                            <li><i class="fas fa-check-circle"></i> 24/7 matron & security</li>
+                            <li><i class="fas fa-check-circle"></i> Three meals + snacks</li>
+                            <li><i class="fas fa-check-circle"></i> Evening prep supervision</li>
+                        </ul>
+                        <a href="#admissions" class="program-cta">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="programs-cta">
+                    <p>Not sure which program is right for your child?</p>
+                    <a href="https://wa.me/256700123456" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Chat with Our Academic Advisor
+                    </a>
+                </div>
+            </div>
+        </section>
+
+      <!-- ===== ADMISSIONS SECTION - COMPACT CARDS ===== -->
+<section id="admissions" class="section section-colored">
+    <div class="container">
+        <div class="section-header light">
+            <span class="section-tag">Start Here</span>
+            <h2>Begin Your <span class="highlight">Admission</span> Journey</h2>
+            <p class="section-description">Fill in the simple form below and our admissions team will contact you within 2 hours</p>
+        </div>
+        
+        <div class="admissions-wrapper">
+            <!-- LEFT SIDE - COMPACT INFO CARDS -->
+            <div class="admissions-info">
+                <!-- Card 1: Timeline - Smaller -->
+                <div class="info-card">
+                    <h4><i class="fas fa-clock"></i> 2025 Timeline</h4>
+                    <ul class="compact-list">
+                        <li><span class="badge">Early:</span> Jan 15 - Mar 30</li>
+                        <li><span class="badge">Regular:</span> Apr 1 - Jul 31</li>
+                        <li><span class="badge">Late:</span> Aug 1 - Oct 15</li>
+                    </ul>
+                    <p class="info-note small">* Scholarships available</p>
+                </div>
+                
+                <!-- Card 2: Documents - Smaller -->
+                <div class="info-card">
+                    <h4><i class="fas fa-file-alt"></i> Required Docs</h4>
+                    <ul class="compact-list">
+                        <li>Last 2 years report cards</li>
+                        <li>Birth certificate</li>
+                        <li>Passport photos (2)</li>
+                        <li>Immunization record</li>
+                    </ul>
+                </div>
+                
+                <!-- Card 3: Benefits - Smaller -->
+                <div class="info-card">
+                    <h4><i class="fas fa-percent"></i> Early Bird</h4>
+                    <ul class="compact-list">
+                        <li>15% tuition discount</li>
+                        <li>Free uniform set</li>
+                        <li>Priority boarding</li>
+                        <li>Free assessment</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- RIGHT SIDE - FORM (SAME SIZE) -->
+            <div class="form-card">
+                <h3>Request Admission Information</h3>
+                <form id="admissionForm">
+                    <div class="input-group">
+                        <label for="name">Full Name <span>*</span></label>
+                        <input type="text" id="name" placeholder="e.g., John Omondi" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="phone">Phone Number <span>*</span></label>
+                        <input type="tel" id="phone" placeholder="+256 700 000 000" required>
+                    </div>
+                    
+                    <div class="input-row">
+                        <div class="input-group half">
+                            <label for="studentAge">Student Age <span>*</span></label>
+                            <select id="studentAge" required>
+                                <option value="">Select age</option>
+                                <option value="14-15">14-15 years</option>
+                                <option value="16-17">16-17 years</option>
+                                <option value="18-19">18-19 years</option>
+                                <option value="18-19">20-24 years</option>
+                                <option value="18-19">25-29 years</option>
+                            </select>
+                        </div>
+                        
+                        <div class="input-group half">
+                            <label for="program">Interested Program</label>
+                            <select id="program">
+                                <option value="">Select (optional)</option>
+                                <option value="junior">Junior Secondary (F1-2)</option>
+                                <option value="senior">Senior Secondary (F3-4)</option>
+                                <option value="boarding">Boarding Only</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="message">Questions or Comments</label>
+                        <textarea id="message" rows="2" placeholder="Any specific questions?"></textarea>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="consent" checked>
+                        <label for="consent">I agree to receive communications via WhatsApp</label>
+                    </div>
+                    
+                    <div id="formMessage" class="form-message"></div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large btn-block">
+                        <i class="fas fa-paper-plane"></i> Submit Admission Request
+                    </button>
+                </form>
+                
+                <p class="form-footer">
+                    <i class="fas fa-shield-alt"></i> We respect your privacy. No spam.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- ===== ABOUT SECTION with DIRECTOR MESSAGE ===== -->
+        <section id="about" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Leadership</span>
+                    <h2>Message from the <span class="highlight">Director</span></h2>
+                </div>
+                
+                <div class="director-wrapper">
+                    <div class="director-image">
+                        <img src="director better seed.jpg" alt="DIRECTOR TAIDOR KORYOM">
+                        <div class="image-badge">
+                            <i class="fas fa-award"></i> 20+ Years Experience
+                        </div>
+                    </div>
+                    
+                    <div class="director-message">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p class="message-text">"At Betterseed, we believe every child carries a unique seed of greatness. Our mission is to nurture that seed with academic excellence, strong values, and individual attention. Having served the community for over 15 years in Uganda, we understand the dreams of South Sudanese families and are committed to preparing your children for a bright future – whether in university or their chosen careers.</p>
+                        
+                        <p class="message-text">Our dedicated teachers, modern facilities, and supportive boarding environment create the perfect conditions for growth. I invite you to visit our campus and see the Betterseed difference for yourself."</p>
+                        
+                        <div class="director-signature">
+                            <strong>TAIDOR KORYOM</strong>
+                            <span>Founder & Director</span>
+                        </div>
+                        
+                        <div class="director-stats">
+                            <div class="stat">
+                                <span class="stat-num">15+</span>
+                                <span class="stat-label">Years in Uganda</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Qualified Teachers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-num">1:15</span>
+                                <span class="stat-label">Teacher Ratio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trust Badges -->
+                <div class="trust-badges">
+                    <div class="badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>Ministry of Education Accredited</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>South Sudan Curriculum Approved</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-shield"></i>
+                        <span>Safe School Certification</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GALLERY SECTION ===== -->
+        <section id="gallery" class="section section-gray">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Campus Life</span>
+                    <h2>See <span class="highlight">Betterseed</span> in Action</h2>
+                    <p class="section-description">A glimpse into daily life at our school</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="Students Two.jpg" loading="lazy" alt="Modern classroom">
+                        <div class="gallery-caption">Interactive Classrooms</div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="Better seed football team.jpg" loading="lazy" alt="Sports field">
+                        <div class="gallery-caption">Sports & Recreation</div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="Basketball one.jpg" loading="lazy" alt="basketball">
+                        <div class="gallery-caption">basketball</div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="Culture Three.jpg" loading="lazy" alt="Culture">
+                        <div class="gallery-caption">Culture</div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="Culture four.jpg" loading="lazy" alt="Culture">
+                        <div class="gallery-caption">culture</div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="Students Three.jpg" loading="lazy" alt="Student">
+                        <div class="gallery-caption">Students</div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="betterseed 10.jpg" loading="lazy" alt="Our school">
+                        <div class="gallery-caption">Our school</div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="Debate One.jpg" loading="lazy" alt="Debates">
+                        <div class="gallery-caption">Debates</div>
+                    </div>
+                </div>
+                
+                <div class="gallery-cta">
+                    <a href="#" class="btn btn-outline">View Full Gallery <i class="fas fa-images"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TESTIMONIALS SECTION ===== -->
+        <section id="testimonials" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Parent Stories</span>
+                    <h2>What Families <span class="highlight">Say</span> About Us</h2>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"I moved from Juba to Adjumani specifically for Betterseed. The teachers genuinely care about my son's progress. In two years, his grades have improved dramatically and he's made wonderful friends."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=100&auto=format" alt="Parent">
+                            <div>
+                                <strong>Sarah Ladu</strong>
+                                <span>Parent of Form 3 Student</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The boarding facility is exceptional. My daughter feels safe and well-cared for. The weekend activities keep her engaged and the food is nutritious. Thank you, Betterseed!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format" alt="Parent">
+                            <div>
+                                <strong>James Malual</strong>
+                                <span>Parent of Boarding Student</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"My son was struggling with sciences. The extra tutoring and small class sizes made all the difference. He's now top of his class and wants to study medicine. Forever grateful."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100&auto=format" alt="Parent">
+                            <div>
+                                <strong>Nyakuma Peter</strong>
+                                <span>Parent of Form 4 Student</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonials-controls">
+                        <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                        <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FAQ SECTION ===== -->
+        <section id="faq" class="section section-gray">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Got Questions?</span>
+                    <h2>Frequently Asked <span class="highlight">Questions</span></h2>
+                </div>
+                
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Is the South Sudan curriculum recognized in Uganda?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! The South Sudan curriculum is fully recognized in Uganda. Our students sit for the South Sudan Certificate of Education, which is accepted by universities in Uganda, East Africa, and internationally. Many of our graduates continue to Makerere, Kyambogo, and universities abroad.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What are the school fees?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Fees vary by program (day vs boarding) and form level. Day students range from $800-$1200 per term. Boarding ranges from $1500-$2200 per term. We offer payment plans and scholarships for meritorious students. Contact our admissions office for a detailed breakdown.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Do you provide transportation?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we have school buses serving major routes within Adjumani town and surrounding areas. Additional fee applies. Boarding students are picked up at the beginning and end of term from designated points.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What is the application process?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>1. Submit inquiry form <br>2. Entrance assessment (Math & English) <br>3. Interview with parent and student <br>4. Offer letter and fee payment <br>5. Orientation and start!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Do you offer scholarships?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! We offer merit-based scholarships for outstanding students (top 5% on entrance exam) and need-based financial aid. Up to 50% tuition reduction available. Apply early as slots are limited.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What extracurricular activities are available?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Football, basketball, volleyball, netball, debate club, drama, music (choir & instruments), science club, chess, and community service. All students participate in at least one activity per term.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-cta">
+                    <p>Still have questions?</p>
+                    <a href="https://wa.me/256700123456" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Ask on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION with MAP ===== -->
+        <section id="contact" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2>Visit <span class="highlight">Betterseed</span> Today</h2>
+                </div>
+                
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <i class="fas fa-map-pin"></i>
+                            <h4>Our Location</h4>
+                            <p>Kampala<br>Kisubi off Entebbe road<br>Kampala city, Uganda</p>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <i class="fas fa-phone-alt"></i>
+                            <h4>Call Us</h4>
+                            <p>+256 XXX XXX XXX<br>+256 XXX XXX XXX</p>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email Us</h4>
+                            <p>admissions@betterseed.sc.ug<br>info@betterseed.sc.ug</p>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Office Hours</h4>
+                            <p>Mon-Fri: 8am - 5pm<br>Sat: 9am - 1pm<br>Sunday: Closed</p>
+                        </div>
+                        
+                        <div class="contact-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d510986.735798731!2d31.7272348!3d3.372779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1772b7b8f7b8b7b7%3A0x9e8b3f8b1b8b7b!2sAdjumani!5e0!3m2!1sen!2sug!4v1710000000000" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-about">
+                        <div class="footer-logo">
+                            <i class="fas fa-seedling"></i> Betterseed<span>.</span>
+                        </div>
+                        <p>Providing quality South Sudan curriculum education in Uganda since 2008. Nurturing future leaders with academic excellence and strong values.</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#programs">Programs</a></li>
+                            <li><a href="#admissions">Admissions</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">School Calendar</a></li>
+                            <li><a href="#">Fee Structure</a></li>
+                            <li><a href="#">Application Form</a></li>
+                            <li><a href="#">Scholarships</a></li>
+                            <li><a href="#">Parent Portal</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-newsletter">
+                        <h4>Stay Updated</h4>
+                        <p>Subscribe to our newsletter</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Betterseed International School. All rights reserved. | South Sudan Curriculum in Uganda</p>
+                <p> Built by BARON CREATIVE AGENCY </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
